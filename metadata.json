@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Multi-Modal Runner",
+  "description": "An interactive web application featuring a 3D runner game built with Three.js, a real-time voice conversation powered by Gemini Live API, and a grounded search feature with text-to-speech capabilities.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
